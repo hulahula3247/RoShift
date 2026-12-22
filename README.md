@@ -1,6 +1,8 @@
 # RoShift
 ### Lazy Shift and Weight-aware Rotation for Activation Sparsity in LLM Inference
 
+**Accepted at ICLR 2027**
+
 **Geunsoo Song · Jiwon Seo · Hoeseok Yang · Youngmin Yi**
 
 [Paper (arXiv)](https://arxiv.org/abs/2611.20549) · [Quick Start](#quick-start) · [Accuracy](docs/ACCURACY.md) · [Speedup](docs/SPEEDUP.md)
