@@ -47,13 +47,11 @@ For full benchmark evaluation and decoding-speed measurements, see the [Accuracy
 If you find our work or code useful, please consider citing our paper.
 
 ```bibtex
-@misc{song2026roshift,
+@inproceedings{song2027roshift,
   title={RoShift: Lazy Shift and Weight-aware Rotation for Activation Sparsity in LLM Inference},
   author={Song, Geunsoo and Seo, Jiwon and Yang, Hoeseok and Yi, Youngmin},
-  year={2026},
-  eprint={2611.20549},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
+  booktitle={International Conference on Learning Representations},
+  year={2027},
   url={https://arxiv.org/abs/2611.20549}
 }
 ```
